@@ -16,6 +16,7 @@
 ### OH Myyyyyy Stack
 
 *Core Languages & Runtime*
+
 ![Python](https://img.shields.io/badge/Python-blue?style=flat-square&logo=python)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
@@ -28,6 +29,7 @@
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 
 *Web & Frontend*
+
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
 ![VitePress](https://img.shields.io/badge/VitePress-646CFF?style=flat-square&logo=vitepress&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
@@ -39,6 +41,7 @@
 ![MUI](https://img.shields.io/badge/MUI-007FFF?style=flat-square&logo=mui&logoColor=white)
 
 *Systems & Tools*
+
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
@@ -60,6 +63,7 @@
 ![Fish](https://img.shields.io/badge/Fish-FF6F00?style=flat-square&logo=fishshell&logoColor=white)
 
 *Scratch!!!*
+
 ![TurboWarp](https://img.shields.io/badge/TurboWarp-FF4C4C?style=flat-square&logo=scratch&logoColor=white)
 ![02Engine](https://img.shields.io/badge/02Engine-00BAAD?style=flat-square&logo=scratch&logoColor=white)
 
